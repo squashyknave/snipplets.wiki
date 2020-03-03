@@ -1,6 +1,4 @@
-`//user
-
-<?php
+`<?php
 
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\Hash;
@@ -46,4 +44,5 @@ class UsersTableSeeder extends Seeder
         $organisatie->roles()->attach($organisatieRole);
         $klant->roles()->attach($klantRole);
     }
-}`
+}
+`
