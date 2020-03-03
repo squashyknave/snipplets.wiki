@@ -1,4 +1,4 @@
-//user
+`//user
 
 <?php
 
@@ -46,4 +46,4 @@ class UsersTableSeeder extends Seeder
         $organisatie->roles()->attach($organisatieRole);
         $klant->roles()->attach($klantRole);
     }
-}
+}`
