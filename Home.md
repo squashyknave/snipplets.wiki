@@ -268,4 +268,4 @@ Gate::define('manage-users', function ($user){
 
 
 
-
+php artisan db:seed
