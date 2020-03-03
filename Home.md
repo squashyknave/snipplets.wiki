@@ -9,3 +9,5 @@
 `https://www.tutsmake.com/laravel-6-import-export-excel-csv-to-database-example/`
 
 `https://appdividend.com/2019/09/21/laravel-6-validation-example-validation-in-laravel-tutorial/`
+
+`https://laracasts.com/discuss/channels/laravel/date-format-validation`
