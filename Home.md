@@ -231,3 +231,23 @@ if(Gate::Denies('delete-users')){
         $user->delete();
 
         return redirect()->route('admin.users.index');
+
+
+//User.php
+
+`    public function hasAnyRoles($roles){
+
+        if($this->roles()->whereIn('name', $roles)->first()){
+            return true;
+        }
+        return false;
+    }
+public function hasRole($role){
+
+        if($this->roles()->where('name', $role)->first()){
+            return true;
+        }
+        return false;
+    }`
+
+
